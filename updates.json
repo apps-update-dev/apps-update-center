@@ -174,16 +174,16 @@
       "id": "driveking",
       "name": "网盘之王",
       "package": "com.driveking.app",
-      "version": "1.18",
-      "versionCode": 118,
+      "version": "1.19",
+      "versionCode": 119,
       "force": true,
       "reason": "旧版本已废弃，请更新后使用",
       "notes": [
         "修复115列表模式空白、切换视图丢内容、搜索框文字截断",
-        "更新下载镜像加速竞速、进度速率显示、断点续传失败自动换线"
+        "更新按钮直接跳仓库下载"
       ],
-      "download_url": "https://github.com/apps-update-dev/apps-update-center/releases/download/driveking-v1.18/v118.apk",
-      "sha256": "7b4237df76caeefde48fa0bbe5c321866b26d3035a0713f6bee9ba5a8c8c6d17"
+      "download_url": "https://github.com/apps-update-dev/apps-update-center/releases/download/driveking-v1.19/v119.apk",
+      "sha256": "86b32a9f3f0db2bb9b39fcd164f30a7c547ca1f2f62c9c7a6eda974a133b062b"
     }
   ]
 }
