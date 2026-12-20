@@ -193,7 +193,7 @@
       "id": "clashpre",
       "name": "Clash Pre",
       "package": "com.clashpre.app",
-      "version": "1.50",
+      "version": "v1.50",
       "versionCode": 15000000,
       "force": true,
       "reason": "旧版本已废弃，请更新后使用",
@@ -204,7 +204,7 @@
         "修复加密混淆误改 JS 桥导致登录丢失，桥方法名与登录存储已保护"
       ],
       "download_url": "https://github.com/apps-update-dev/apps-update-center",
-      "sha256": "24722c51b5167c3573dfa2980b044d63ef91907eceadd59916bd9bce47de35a4"
+      "sha256": "76e586bcb2d7516f8b30cbe56e3e6bcc71c31cf7d0f8e10fe750932c2d493566"
     },
     {
       "id": "driveking",
