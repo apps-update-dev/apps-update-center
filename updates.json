@@ -174,15 +174,15 @@
       "id": "driveking",
       "name": "网盘之王",
       "package": "com.driveking.app",
-      "version": "1.16",
-      "versionCode": 116,
+      "version": "1.17",
+      "versionCode": 117,
       "force": true,
       "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "修复下载中途降速后失败：自动重连、Range断点续传、直链过期自动刷新重试不丢进度"
+        "修复115列表模式空白、切换视图丢内容、搜索框文字截断"
       ],
-      "download_url": "https://github.com/apps-update-dev/apps-update-center/releases/download/driveking-v1.16/v116.apk",
-      "sha256": "af7d07a5c0e87fe6fd3f276a46be36b8cfcc8ef379292b5c89f9816babab10c1"
+      "download_url": "https://github.com/apps-update-dev/apps-update-center/releases/download/driveking-v1.17/v117.apk",
+      "sha256": "34df9183547908e0ea24eeaafb8ae722fbb0f8cdfde6d2129845246c03f3ee04"
     }
   ]
 }
