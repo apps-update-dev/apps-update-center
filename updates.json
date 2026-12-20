@@ -210,8 +210,8 @@
       "id": "driveking",
       "name": "网盘之王",
       "package": "com.driveking.app",
-      "version": "1.14",
-      "versionCode": 114,
+      "version": "1.15",
+      "versionCode": 115,
       "force": true,
       "reason": "旧版本已废弃，请更新后使用",
       "notes": [
@@ -224,7 +224,7 @@
         "新增更多面板：星标/回收站/数据报告/隐藏模式、列表网格切换、文件夹置顶、显示封面、六种排序、九类筛选，全部真生效记住选择"
       ],
       "download_url": "https://github.com/apps-update-dev/apps-update-center",
-      "sha256": "7eb7ab1879f031f84d524517a2efc1f71bdfd4070fc37a0dac6e2ded011acff4"
+      "sha256": "79f2e2c4d816805589aadf3b01a4cab473a95dd258ac5c2aadacddadb894addf"
     }
   ]
 }
