@@ -1,116 +1,225 @@
 {
-  "repo": "apps-update-center",
+  "repo": "apps-update-dev/apps-update-center",
   "updated": "2026-12-20",
   "apps": [
     {
       "id": "magnetking",
       "name": "磁力之王",
       "package": "com.magnetking.app",
-      "version": "1.81",
+      "version": "1.82",
+      "versionCode": 182,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "修复快进快退跳开头"
-      ]
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "快进快退跳开头已根治保留"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "9b2d3debede65256f6dfe85313b6d3bad985ea6b210e282e77b1c92e4fc00e4f"
     },
     {
       "id": "javking",
       "name": "JAV之王",
       "package": "com.javking.app",
-      "version": "1.81",
+      "version": "1.82",
+      "versionCode": 182,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "修复快进快退跳开头"
-      ]
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "快进快退跳开头已根治保留"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "062722128a5b8ba965fab1e25815e61be315f655b9334271d084ea5d75176bca"
     },
     {
       "id": "downloadking",
       "name": "下载之王",
       "package": "com.downloadking.app",
-      "version": "1.18",
+      "version": "1.19",
+      "versionCode": 119,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "抖音去水印超清",
-        "快手去水印超清"
-      ]
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "抖音/快手去水印超清保留"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "5497868c02387f24feadcee6ab592f05cfe0f146dbdb168fd65cf7b74844177f"
     },
     {
       "id": "playerking",
       "name": "播放之王",
       "package": "com.playerking.app",
-      "version": "1.10",
-      "notes": []
+      "version": "1.11",
+      "versionCode": 111,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "1c12975456dd3313f0f2d242eb3816fd142e9adb961bf36b45ca21354e178929"
     },
     {
       "id": "shortdramaking",
       "name": "短剧之王",
       "package": "com.shortdramaking.app",
-      "version": "1.22",
+      "version": "1.23",
+      "versionCode": 123,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "17源竞速换源",
-        "播放防盗链代理",
-        "大陆直连提示VPN"
-      ]
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "17源镜像竞速、自动换源保留"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "3fd4f1187f668e7630f4d23c857129f036b187d4b12ba66003786f9da4f8c05e"
     },
     {
       "id": "manhwaking",
       "name": "韩漫之王",
       "package": "com.manhwaking.app",
-      "version": "1.25",
+      "version": "1.26",
+      "versionCode": 126,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "修复观看内容断"
-      ]
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "观看内容断修复保留"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "cac035f90b537553eff795048ad4792388557fe96aad50c7851c274593638dd5"
     },
     {
       "id": "novelking",
       "name": "小说之王",
       "package": "com.novelking.app",
-      "version": "1.16",
-      "notes": []
+      "version": "1.17",
+      "versionCode": 117,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "a95ff9440047910621eaae1e19264c8a8826072862bc66769974eb9703fc7257"
     },
     {
       "id": "musicking",
       "name": "音乐之王",
       "package": "com.musicking.app",
-      "version": "1.15",
-      "notes": []
+      "version": "1.16",
+      "versionCode": 116,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "1cd17214e91f8595d1d5c9e55134fc37a2f70e9e187ec4e58740e3c1899875ec"
     },
     {
       "id": "libraryking",
       "name": "影库之王",
       "package": "com.libraryking.app",
-      "version": "1.06",
-      "notes": []
+      "version": "1.07",
+      "versionCode": 107,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "4d96ca4d248b92536e670762a9d30cee0eb4e79429db6d511ffd7d489a30fcc4"
     },
     {
       "id": "pictureking",
       "name": "美图之王",
       "package": "com.pictureking.app",
-      "version": "1.05",
-      "notes": []
+      "version": "1.06",
+      "versionCode": 106,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "961a4e885f6acc19b5313cea3d67a611ee923b5fc0ed6725ae1869532b41c457"
     },
     {
       "id": "apkextractor",
       "name": "APK提取器",
       "package": "com.apkextractor.app",
-      "version": "2.8",
-      "notes": []
+      "version": "2.9",
+      "versionCode": 291,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "842ecd877e8e40a06125a24dafe26f2d14396d9dee252a798fa65c0d8c89ed0f"
     },
     {
       "id": "clashpre",
       "name": "Clash Pre",
       "package": "com.clashpre.app",
-      "version": "140",
-      "notes": []
+      "version": "150",
+      "versionCode": 15000000,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
+      "notes": [
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "核心未改动"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "c02f291c0972127c5271a5c7eca61616e08a38e28b20e087a2d3b8724b1d2088"
     },
     {
       "id": "driveking",
       "name": "网盘之王",
       "package": "com.driveking.app",
-      "version": "1.12",
+      "version": "1.13",
+      "versionCode": 113,
+      "force": true,
+      "reason": "旧版本已废弃，请更新后使用",
       "notes": [
-        "长按菜单",
-        "下载视频墙",
-        "播放进度条",
-        "115封面匹配",
-        "回退逐层返回"
-      ]
+        "强制更新推送卡上线：新版发布后旧版强制废弃，不更新进不去",
+        "全软件加密防破译：代码混淆、资源加密、签名校验，改包重签名直接退出",
+        "防绕过：回退/点空白/切后台/杀进程/断网都不能绕过强制卡",
+        "云下载任务深度优化：默认折叠不刷屏，全部/下载中/已完成/已失败筛选带计数",
+        "云任务多选/全选，删除选中、清空已完成/已失败/全部，删除前确认",
+        "只清任务记录不删已落地文件，双盘分开标识各自可清",
+        "状态人话显示，带进度条/大小/时间，可搜索，可按时间/名称/进度排序",
+        "长按云任务菜单：删除/重试/查看文件"
+      ],
+      "download_url": "https://github.com/apps-update-dev/apps-update-center",
+      "sha256": "c85c9877d5347cd746ff42a01e8bebd30596881a98c7057d8390509eac5f1b18"
     }
   ]
 }
