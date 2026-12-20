@@ -182,7 +182,7 @@
         "更新按钮直接跳仓库下载",
         "修复查更新失败：镜像备链竞速重试，失败明确提示开VPN"
       ],
-      "download_url": "https://github.com/apps-update-dev/apps-update-center/releases/download/driveking-v1.20/v120.apk",
+      "download_url": "https://github.com/apps-update-dev/apps-update-center/releases",
       "sha256": "d8321029e56fbe87a8e6a048c18da2a70e253b3f1c975cb7c275cdccbc9ed9a2"
     }
   ]
