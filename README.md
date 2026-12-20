@@ -1,1 +1,1 @@
-# liangzi-apps
+# apps-update-center
