@@ -193,7 +193,7 @@
       "id": "clashpre",
       "name": "Clash Pre",
       "package": "com.clashpre.app",
-      "version": "150",
+      "version": "1.50",
       "versionCode": 15000000,
       "force": true,
       "reason": "旧版本已废弃，请更新后使用",
@@ -204,7 +204,7 @@
         "修复加密混淆误改 JS 桥导致登录丢失，桥方法名与登录存储已保护"
       ],
       "download_url": "https://github.com/apps-update-dev/apps-update-center",
-      "sha256": "c02f291c0972127c5271a5c7eca61616e08a38e28b20e087a2d3b8724b1d2088"
+      "sha256": "24722c51b5167c3573dfa2980b044d63ef91907eceadd59916bd9bce47de35a4"
     },
     {
       "id": "driveking",
@@ -224,7 +224,7 @@
         "新增更多面板：星标/回收站/数据报告/隐藏模式、列表网格切换、文件夹置顶、显示封面、六种排序、九类筛选，全部真生效记住选择"
       ],
       "download_url": "https://github.com/apps-update-dev/apps-update-center",
-      "sha256": "b9d07ca5c2fccc90e174416be7b0af9514fff40035ba4d5bb6c2683a3a56053d"
+      "sha256": "7eb7ab1879f031f84d524517a2efc1f71bdfd4070fc37a0dac6e2ded011acff4"
     }
   ]
 }
