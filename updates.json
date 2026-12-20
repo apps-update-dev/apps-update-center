@@ -1,5 +1,5 @@
 {
-  "repo": "2105568082-web/liangzi-apps",
+  "repo": "apps-update-center",
   "updated": "2026-12-20",
   "apps": [
     {
@@ -9,10 +9,7 @@
       "version": "1.81",
       "notes": [
         "修复快进快退跳开头"
-      ],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      ]
     },
     {
       "id": "javking",
@@ -21,10 +18,7 @@
       "version": "1.81",
       "notes": [
         "修复快进快退跳开头"
-      ],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      ]
     },
     {
       "id": "downloadking",
@@ -34,20 +28,14 @@
       "notes": [
         "抖音去水印超清",
         "快手去水印超清"
-      ],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      ]
     },
     {
       "id": "playerking",
       "name": "播放之王",
       "package": "com.playerking.app",
       "version": "1.10",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "shortdramaking",
@@ -58,10 +46,7 @@
         "17源竞速换源",
         "播放防盗链代理",
         "大陆直连提示VPN"
-      ],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      ]
     },
     {
       "id": "manhwaking",
@@ -70,89 +55,62 @@
       "version": "1.25",
       "notes": [
         "修复观看内容断"
-      ],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      ]
     },
     {
       "id": "novelking",
       "name": "小说之王",
       "package": "com.novelking.app",
       "version": "1.16",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "musicking",
       "name": "音乐之王",
       "package": "com.musicking.app",
       "version": "1.15",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "libraryking",
       "name": "影库之王",
       "package": "com.libraryking.app",
       "version": "1.06",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "pictureking",
       "name": "美图之王",
       "package": "com.pictureking.app",
       "version": "1.05",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "apkextractor",
       "name": "APK提取器",
       "package": "com.apkextractor.app",
       "version": "2.8",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "clashpre",
       "name": "Clash Pre",
       "package": "com.clashpre.app",
       "version": "140",
-      "notes": [],
-      "force": true,
-      "reason": "旧版本已停止使用，请更新到最新版本后继续使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps"
+      "notes": []
     },
     {
       "id": "driveking",
       "name": "网盘之王",
       "package": "com.driveking.app",
-      "version": "1.14",
+      "version": "1.12",
       "notes": [
-        "长按菜单：播放/下载/直链/改名/移动/收藏/移入垃圾",
-        "下载视频墙：顶部总进度速率+每卡进度速率",
-        "播放进度条可拉动，拖动松手跳转",
-        "115封面参考光鸭同套匹配，右边正版图",
-        "回退键逐层返回文件夹",
-        "强制更新推送卡+加密防破译（测试）",
-        "云下载任务可折叠管理：多选/全选/删除/清空已完成/已失败/全部，长按菜单重试/查看/删除，只清任务记录不删文件"
-      ],
-      "force": true,
-      "reason": "测试强制更新：旧版本已强制废弃，不更新不允许使用。",
-      "download_url": "https://github.com/2105568082-web/liangzi-apps",
-      "versionCode": 114
+        "长按菜单",
+        "下载视频墙",
+        "播放进度条",
+        "115封面匹配",
+        "回退逐层返回"
+      ]
     }
   ]
 }
