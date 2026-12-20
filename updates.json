@@ -2,18 +2,115 @@
   "repo": "2105568082-web/liangzi-apps",
   "updated": "2026-12-20",
   "apps": [
-    {"id":"magnetking","name":"磁力之王","package":"com.magnetking.app","version":"1.81","notes":["修复快进快退跳开头"]},
-    {"id":"javking","name":"JAV之王","package":"com.javking.app","version":"1.81","notes":["修复快进快退跳开头"]},
-    {"id":"downloadking","name":"下载之王","package":"com.downloadking.app","version":"1.18","notes":["抖音去水印超清","快手去水印超清"]},
-    {"id":"playerking","name":"播放之王","package":"com.playerking.app","version":"1.10","notes":[]},
-    {"id":"shortdramaking","name":"短剧之王","package":"com.shortdramaking.app","version":"1.21","notes":[]},
-    {"id":"manhwaking","name":"韩漫之王","package":"com.manhwaking.app","version":"1.25","notes":["修复观看内容断"]},
-    {"id":"novelking","name":"小说之王","package":"com.novelking.app","version":"1.16","notes":[]},
-    {"id":"musicking","name":"音乐之王","package":"com.musicking.app","version":"1.15","notes":[]},
-    {"id":"libraryking","name":"影库之王","package":"com.libraryking.app","version":"1.06","notes":[]},
-    {"id":"pictureking","name":"美图之王","package":"com.pictureking.app","version":"1.05","notes":[]},
-    {"id":"apkextractor","name":"APK提取器","package":"com.apkextractor.app","version":"2.8","notes":[]},
-    {"id":"clashpre","name":"Clash Pre","package":"com.clashpre.app","version":"140","notes":[]},
-    {"id":"driveking","name":"网盘之王","package":"com.driveking.app","version":"1.12","notes":["长按菜单","下载视频墙","播放进度条","115封面匹配","回退逐层返回"]}
+    {
+      "id": "magnetking",
+      "name": "磁力之王",
+      "package": "com.magnetking.app",
+      "version": "1.81",
+      "notes": [
+        "修复快进快退跳开头"
+      ]
+    },
+    {
+      "id": "javking",
+      "name": "JAV之王",
+      "package": "com.javking.app",
+      "version": "1.81",
+      "notes": [
+        "修复快进快退跳开头"
+      ]
+    },
+    {
+      "id": "downloadking",
+      "name": "下载之王",
+      "package": "com.downloadking.app",
+      "version": "1.18",
+      "notes": [
+        "抖音去水印超清",
+        "快手去水印超清"
+      ]
+    },
+    {
+      "id": "playerking",
+      "name": "播放之王",
+      "package": "com.playerking.app",
+      "version": "1.10",
+      "notes": []
+    },
+    {
+      "id": "shortdramaking",
+      "name": "短剧之王",
+      "package": "com.shortdramaking.app",
+      "version": "1.22",
+      "notes": [
+        "17源竞速换源",
+        "播放防盗链代理",
+        "大陆直连提示VPN"
+      ]
+    },
+    {
+      "id": "manhwaking",
+      "name": "韩漫之王",
+      "package": "com.manhwaking.app",
+      "version": "1.25",
+      "notes": [
+        "修复观看内容断"
+      ]
+    },
+    {
+      "id": "novelking",
+      "name": "小说之王",
+      "package": "com.novelking.app",
+      "version": "1.16",
+      "notes": []
+    },
+    {
+      "id": "musicking",
+      "name": "音乐之王",
+      "package": "com.musicking.app",
+      "version": "1.15",
+      "notes": []
+    },
+    {
+      "id": "libraryking",
+      "name": "影库之王",
+      "package": "com.libraryking.app",
+      "version": "1.06",
+      "notes": []
+    },
+    {
+      "id": "pictureking",
+      "name": "美图之王",
+      "package": "com.pictureking.app",
+      "version": "1.05",
+      "notes": []
+    },
+    {
+      "id": "apkextractor",
+      "name": "APK提取器",
+      "package": "com.apkextractor.app",
+      "version": "2.8",
+      "notes": []
+    },
+    {
+      "id": "clashpre",
+      "name": "Clash Pre",
+      "package": "com.clashpre.app",
+      "version": "140",
+      "notes": []
+    },
+    {
+      "id": "driveking",
+      "name": "网盘之王",
+      "package": "com.driveking.app",
+      "version": "1.12",
+      "notes": [
+        "长按菜单",
+        "下载视频墙",
+        "播放进度条",
+        "115封面匹配",
+        "回退逐层返回"
+      ]
+    }
   ]
 }
